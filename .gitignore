@@ -1,5 +1,10 @@
 .streamlit/secrets.toml
 
+# MRKT bot secrets and runtime data
+.env
+*.session
+mrkt_bot.db
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
